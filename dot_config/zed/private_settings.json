@@ -50,7 +50,7 @@
         "rst": true,
         "toml": true
     },
-    "buffer_font_family": "JetBrainsMono Nerd Font",
+    "buffer_font_family": "Ioskeley Mono",
     "edit_predictions": {
         "copilot": {
             "proxy": null,
